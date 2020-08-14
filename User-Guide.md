@@ -10,7 +10,7 @@ Download [celadon release](https://github.com/projectceladon/celadon-binary), e.
 $ mkdir ~/setup/
 $ #Put release tarball under ~/setup/.
 $ cd ~/setup
-$ tar zxvf caas-releasefiles-userdebug.tar.gz
+$ tar zxvf caas-releasefiles-${build_variant}.tar.gz
 $ sudo -E ./scripts/setup_host.sh
 ```
 ### 2. Create a new folder to hold guest specified resources
