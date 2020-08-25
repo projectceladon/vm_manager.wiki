@@ -17,12 +17,13 @@ $ sudo -E ./scripts/setup_host.sh
 ```bash
 $ mkdir ~/caas1
 $ cp ~/setup/OVMF.fd ~/caas1/
+$ mkdir -p ~/caas1/vtpm0
 ```
 
 ### 3. Install vm-manager
 #### Method 1 -- Download [release package](https://github.com/projectceladon/vm_manager/releases)
 ```bash
-$ sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb #sudo apt-get install ./vm-manager_vx.y.z_$OS_VER.deb
+$ sudo apt-get install ./vm-manager_vx.y.z_$OS_VER.deb #or sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb
 ```
 
 #### Method 2 -- Build and install from source:
@@ -67,7 +68,7 @@ $ vm-manager -c
 ```
 Fill all required fields and save. (currently flashfiles and extra fields are optional, all other fields must be filled)
 Example:
-![TUI](https://user-images.githubusercontent.com/35018399/89978709-bbb06880-dca0-11ea-91e2-a2afbb66c65e.png)
+![TUI](https://user-images.githubusercontent.com/35018399/91111424-17bcb900-e6b3-11ea-8b45-a9e6a1f1a3f0.png)
 
 After **SAVE**, a ini file will be created under ~/.intel/.civ/civ-1.ini
 
