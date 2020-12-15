@@ -23,7 +23,7 @@ $ mkdir -p ~/caas1/vtpm0
 ### 3. Install vm-manager
 #### Method 1 -- Download [release package](https://github.com/projectceladon/vm_manager/releases)
 ```bash
-$ sudo apt-get install ./vm-manager_vx.y.z_$OS_VER.deb && sudo apt-get -f install #or sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb
+$ sudo apt-get install ./vm-manager_vx.y.z_$OS_VER.deb #or sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb && sudo apt-get -f install
 ```
 
 #### Method 2 -- Build and install from source:
