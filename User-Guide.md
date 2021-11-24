@@ -63,6 +63,8 @@ Options:
 ```
 
 ### 5. Create a new CiV
+There are two options to create/configure a CiV instance
+#### Option 1 -- TEXT based UI:
 ```bash
 $ vm-manager -c
 ```
@@ -71,6 +73,22 @@ Example:
 ![TUI](https://user-images.githubusercontent.com/35018399/91111424-17bcb900-e6b3-11ea-8b45-a9e6a1f1a3f0.png)
 
 After **SAVE**, a ini file will be created under ~/.intel/.civ/civ-1.ini
+
+#### Option 2 -- create/modify ini file directly:
+* create folder to store civ config file
+```bash
+$ mkdir -p ~/.intel/.civ/
+```
+* create config file
+
+For example, you want to name your civ instance as **civ-1**,
+then you need to create **civ-1**.ini under ~/.intel/.civ/
+```bash
+$ touch ~/.intel/.civ/civ-1.ini
+```
+* modify config file as your wish
+
+Follow the sample ini to config your civ instance: [guest01.ini](https://github.com/projectceladon/vm_manager/blob/master/sample/guest01.ini)
 
 ### 6. Flash virtual disk if required
 >If the virtual disk image is already flashed, you can skip this step.
