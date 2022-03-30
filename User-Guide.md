@@ -63,18 +63,7 @@ Options:
 ```
 
 ### 5. Create a new CiV
-There are two options to create/configure a CiV instance
-#### Option 1 -- TEXT based UI:
-```bash
-$ vm-manager -c
-```
-Fill all required fields and save. (currently flashfiles and extra fields are optional, all other fields must be filled)
-Example:
-![TUI](https://user-images.githubusercontent.com/35018399/91111424-17bcb900-e6b3-11ea-8b45-a9e6a1f1a3f0.png)
-
-After **SAVE**, a ini file will be created under ~/.intel/.civ/civ-1.ini
-
-#### Option 2 -- create/modify ini file directly:
+Create/modify ini file directly:
 * create folder to store civ config file
 ```bash
 $ mkdir -p ~/.intel/.civ/
