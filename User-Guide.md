@@ -38,28 +38,21 @@ $ sudo dpkg -i ../vm-manager-x.y.z_*.deb #or sudo apt-get install ../vm-manager-
 ```bash
 civ@civ-NUC7i7DNHE:~$ vm-manager -h
 Usage:
-        vm-manager [-c] [-i config_file_path] [-d vm_name] [-b vm_name] [-q vm_name] [-f vm_name] [-m vm_name] [-l] [-v] [-h]
+  vm-manager [-c] [-d vm_name] [-b vm_name] [-q vm_name] [-f vm_name] [-u vm_name] [--get-cid vm_name] [-l] [-v] [-h]
 Options:
-        -c, --create
-                Create a new CiV guest
-        -i, --import
-                Import a CiV guest from existing config file
-        -d, --delete
-                Delete a CiV guest
-        -b, --start
-                Start a CiV guest
-        -q, --stop
-                Stop a CiV guest
-        -f, --flash
-                Flash a CiV guest
-        -u, --update
-                Update an existing CiV guest
-        -l, --list
-                List existing CiV guest
-        -v, --version
-                Show CiV vm-manager version
-        -h, --help
-                Show this help message
+  -h [ --help ]         Show this help message
+  -c [ --create ] arg   Create a CiV guest
+  -d [ --delete ] arg   Delete a CiV guest
+  -b [ --start ] arg    Start a CiV guest
+  -q [ --stop ] arg     Stop a CiV guest
+  -f [ --flash ] arg    Flash a CiV guest
+  -u [ --update ] arg   Update an existing CiV guest
+  --get-cid arg         Get cid of a guest
+  -l [ --list ]         List existing CiV guest
+  -v [ --version ]      Show CiV vm-manager version
+  --start-server        Start host server
+  --stop-server         Stop host server
+  --daemon              start server as a daemon
 ```
 
 ### 5. Create a new CiV
@@ -77,7 +70,7 @@ $ touch ~/.intel/.civ/civ-1.ini
 ```
 * modify config file as your wish
 
-Follow the sample ini to config your civ instance: [guest01.ini](https://github.com/projectceladon/vm_manager/blob/master/sample/guest01.ini)
+Follow the sample ini to config your civ instance: [civ-1.ini](https://github.com/projectceladon/vm_manager/blob/master/sample/civ-1.ini)
 
 ### 6. Flash virtual disk if required
 >If the virtual disk image is already flashed, you can skip this step.
