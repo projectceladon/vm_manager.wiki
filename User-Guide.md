@@ -71,7 +71,8 @@ $ touch ~/.intel/.civ/civ-1.ini
 * modify config file as your wish
 
 Follow the sample ini to config your civ instance: [civ-1.ini](https://github.com/projectceladon/vm_manager/blob/master/sample/civ-1.ini)
-And refer fields description: https://github.com/projectceladon/vm_manager/blob/master/docs/fields.md
+
+And refer fields description: [Fields](https://github.com/projectceladon/vm_manager/blob/master/docs/fields.md)
 
 ### 6. Flash virtual disk if required
 >If the virtual disk image is already flashed, you can skip this step.
