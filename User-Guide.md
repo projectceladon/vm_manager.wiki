@@ -42,11 +42,9 @@ Usage:
 Options:
   -h [ --help ]         Show this help message
   -c [ --create ] arg   Create a CiV guest
-  -d [ --delete ] arg   Delete a CiV guest
   -b [ --start ] arg    Start a CiV guest
   -q [ --stop ] arg     Stop a CiV guest
   -f [ --flash ] arg    Flash a CiV guest
-  -u [ --update ] arg   Update an existing CiV guest
   --get-cid arg         Get cid of a guest
   -l [ --list ]         List existing CiV guest
   -v [ --version ]      Show CiV vm-manager version
